@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Register - Glass UI</title>
+        <link rel="stylesheet" href="CSS/styleindex.css">
+    </head>
+
+    <body>
+        <div class="background"> </div>
+            <div class="container">
+                <form class="glass-card" action="/register" method="POST">
+                    <h2>Create Account</h2>
+                    <p>Join us and start your journey</p>
+
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" placeholder="Your name" required />
+
+                    <label for="email">Enail</label>
+                    <input type="email" id="email" placeholder="Your email: you@example.com" required />
+
+                    <label for="password">Password</label>
+                    <div class="input-box">
+                        <input type="password" id="password" placeholder="************" required />
+                        <span class="toggle-password" onclick="togglePassword()">👁️</span>
+                    </div>
+
+                    <button type="submit">Register</button>
+
+                    <div class="footer">
+                        <p>Already have an account ? <a href="login.html">Login</a> </p>
+                    </div>
+                </form>
+            </div> 
+            
+            <script>
+                function togglePassword() {
+                const passwordInput = document.getElementById("password");
+                const toggleIcon = document.querySelector(".toggle-password");
+
+                if (passwordInput.type === "password") {
+                    passwordInput.type = "text";
+                    toggleIcon.textContent = "🙈"; // icon khi hiện mật khẩu
+                } else {
+                    passwordInput.type = "password";
+                    toggleIcon.textContent = "👁️"; // icon khi ẩn mật khẩu
+                }
+                }
+            </script>
+    </body>
+</html>
